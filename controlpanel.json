@@ -1,0 +1,39 @@
+{
+ "controlpanel": 1,
+ "id": "fart",
+ "title": "fart.title",
+ "group": "more",
+ "icon": "controlpanel.svg",
+ "bus": "ovos.fart.",
+ "blocks": [
+  {"type": "text", "text": "fart.intro"},
+  {
+   "type": "status",
+   "heading": "fart.now",
+   "query": "ovos.fart.status",
+   "refresh": 10,
+   "rows": [
+    {"label": "fart.random", "text": "fart.on", "when": "random"},
+    {"label": "fart.random", "text": "fart.off", "when": "!random"}
+   ],
+   "actions": [
+    {"label": "fart.do_now", "send": "ovos.fart.now"},
+    {"label": "fart.start", "send": "ovos.fart.random.start", "when": "!random"},
+    {"label": "fart.stop", "send": "ovos.fart.random.stop", "when": "random"}
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "fart.settings",
+   "save": {"settings": true},
+   "fields": [
+    {"name": "lie_first", "label": "fart.lie_first", "type": "checkbox", "default": true, "hint": "fart.lie_first_hint"},
+    {"name": "comment_chance", "label": "fart.comments", "type": "slider", "min": 0, "max": 1, "step": 0.1, "default": 0.5, "hint": "fart.comments_hint"},
+    {"name": "random_min_minutes", "label": "fart.min", "type": "number", "min": 1, "max": 1440, "default": 5},
+    {"name": "random_max_minutes", "label": "fart.max", "type": "number", "min": 1, "max": 1440, "default": 60},
+    {"name": "confess_window_sec", "label": "fart.window", "type": "number", "min": 10, "max": 3600, "default": 120, "hint": "fart.window_hint"},
+    {"name": "sounds_dir", "label": "fart.sounds", "type": "text", "hint": "fart.sounds_hint"}
+   ]
+  }
+ ]
+}

@@ -1,6 +1,9 @@
 {"utterance": "c'est toi qui as pété", "lang": "fr-FR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "c'était toi", "lang": "fr-FR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "qui a pété", "lang": "fr-FR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "c'est quoi cette odeur", "lang": "fr-FR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "qu'est ce qui sent comme ça", "lang": "fr-FR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "ça sent mauvais", "lang": "fr-FR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
 {"utterance": "pète", "lang": "fr-FR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "fais un pet", "lang": "fr-FR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "lâche un pet", "lang": "fr-FR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}

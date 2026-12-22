@@ -1,0 +1,23 @@
+{
+ "fart.title": "Pups",
+ "fart.intro": "Ein Pups, wenn du ihn willst oder wenn niemand damit rechnet. Er streitet alles ab – zuerst.",
+ "fart.now": "Gerade jetzt",
+ "fart.random": "Zufällige Pupse",
+ "fart.on": "An",
+ "fart.off": "Aus",
+ "fart.do_now": "Jetzt pupsen",
+ "fart.start": "Zufällige Pupse starten",
+ "fart.stop": "Zufällige Pupse beenden",
+ "fart.no_sounds": "Es wurden keine Pupsgeräusche gefunden.",
+ "fart.settings": "Einstellungen",
+ "fart.lie_first": "Lügt zuerst",
+ "fart.lie_first_hint": "Auf die Frage, wer es war, streitet er es beim ersten Mal ab und gesteht beim zweiten. Aus: Er gesteht sofort.",
+ "fart.comments": "Wie oft er nach einem Pups etwas sagt",
+ "fart.comments_hint": "0 ist nie, 1 ist jedes Mal. Nach zufälligen Pupsen schaut er nur unschuldig und sagt nichts.",
+ "fart.min": "Kürzeste Pause zwischen zufälligen Pupsen (Minuten)",
+ "fart.max": "Längste Pause zwischen zufälligen Pupsen (Minuten)",
+ "fart.window": "Wie lange ein Pups in Erinnerung bleibt (Sekunden)",
+ "fart.window_hint": "So lange kann er ertappt werden, und so lange antwortet er auf „igitt“.",
+ "fart.sounds": "Ordner mit eigenen Geräuschen",
+ "fart.sounds_hint": "Ein Ordner auf dem Gerät mit mp3-, wav-, ogg- oder flac-Dateien. Leer: die mitgelieferten Geräusche."
+}

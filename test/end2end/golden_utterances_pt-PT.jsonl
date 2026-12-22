@@ -1,6 +1,9 @@
 {"utterance": "deste um pum", "lang": "pt-PT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "foste tu", "lang": "pt-PT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "quem deu um pum", "lang": "pt-PT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "que cheiro é este", "lang": "pt-PT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "o que é este cheiro", "lang": "pt-PT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "alguma coisa cheira mal", "lang": "pt-PT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
 {"utterance": "dá um pum", "lang": "pt-PT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "faz um pum", "lang": "pt-PT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "solta um pum", "lang": "pt-PT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}

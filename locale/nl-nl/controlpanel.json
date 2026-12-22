@@ -1,0 +1,23 @@
+{
+ "fart.title": "Scheet",
+ "fart.intro": "Een scheet als je erom vraagt, of als niemand het verwacht. Hij ontkent alles – eerst.",
+ "fart.now": "Nu",
+ "fart.random": "Willekeurige scheten",
+ "fart.on": "Aan",
+ "fart.off": "Uit",
+ "fart.do_now": "Laat nu een scheet",
+ "fart.start": "Start willekeurige scheten",
+ "fart.stop": "Stop willekeurige scheten",
+ "fart.no_sounds": "Er zijn geen scheetgeluiden gevonden.",
+ "fart.settings": "Instellingen",
+ "fart.lie_first": "Liegt eerst",
+ "fart.lie_first_hint": "Als je vraagt wie het was, ontkent hij de eerste keer en bekent hij de tweede keer. Uit: hij bekent meteen.",
+ "fart.comments": "Hoe vaak hij iets zegt na een scheet",
+ "fart.comments_hint": "0 is nooit, 1 is elke keer. Na willekeurige scheten kijkt hij alleen onschuldig en zegt hij niets.",
+ "fart.min": "Kortste pauze tussen willekeurige scheten (minuten)",
+ "fart.max": "Langste pauze tussen willekeurige scheten (minuten)",
+ "fart.window": "Hoe lang een scheet onthouden wordt (seconden)",
+ "fart.window_hint": "Zo lang kan hij betrapt worden, en zo lang antwoordt hij op ‘bah’.",
+ "fart.sounds": "Map met je eigen geluiden",
+ "fart.sounds_hint": "Een map op het apparaat met mp3-, wav-, ogg- of flac-bestanden. Leeg: de meegeleverde geluiden."
+}

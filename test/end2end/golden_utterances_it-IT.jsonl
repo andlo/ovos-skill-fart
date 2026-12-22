@@ -1,6 +1,9 @@
 {"utterance": "hai scoreggiato", "lang": "it-IT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "sei stato tu", "lang": "it-IT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "chi ha scoreggiato", "lang": "it-IT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "cos'è questa puzza", "lang": "it-IT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "cos'è questo odore", "lang": "it-IT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "qualcosa puzza", "lang": "it-IT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
 {"utterance": "scoreggia", "lang": "it-IT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "fai una scoreggia", "lang": "it-IT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "fai una puzzetta", "lang": "it-IT", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}

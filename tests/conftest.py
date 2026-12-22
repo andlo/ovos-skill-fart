@@ -15,6 +15,9 @@ _spec.loader.exec_module(_module)
 FartSkill = _module.FartSkill
 
 
+FartSkill.__del__ = lambda self: None  # there is no real skill to shut down
+
+
 @pytest.fixture
 def skill():
     """A FartSkill instance without a bus - OVOS plumbing is mocked out."""
@@ -28,5 +31,8 @@ def skill():
     s.speak_dialog = MagicMock()
     s.schedule_event = MagicMock()
     s.cancel_scheduled_event = MagicMock()
+    s.add_event = MagicMock()
+    s.activate = MagicMock()
+    s._bus = MagicMock()
     s.initialize()
     return s

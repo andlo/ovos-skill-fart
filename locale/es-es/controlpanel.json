@@ -1,0 +1,23 @@
+{
+ "fart.title": "Pedo",
+ "fart.intro": "Un pedo cuando lo pides o cuando nadie lo espera. Lo niega todo, al principio.",
+ "fart.now": "Ahora mismo",
+ "fart.random": "Pedos al azar",
+ "fart.on": "Activado",
+ "fart.off": "Desactivado",
+ "fart.do_now": "Tirarse un pedo ahora",
+ "fart.start": "Empezar los pedos al azar",
+ "fart.stop": "Parar los pedos al azar",
+ "fart.no_sounds": "No se ha encontrado ningún sonido de pedo.",
+ "fart.settings": "Ajustes",
+ "fart.lie_first": "Primero miente",
+ "fart.lie_first_hint": "Cuando preguntas quién ha sido, la primera vez lo niega y la segunda confiesa. Desactivado: confiesa enseguida.",
+ "fart.comments": "Con qué frecuencia dice algo después de un pedo",
+ "fart.comments_hint": "0 es nunca, 1 es siempre. Después de los pedos al azar solo pone cara de inocente y no dice nada.",
+ "fart.min": "Pausa más corta entre pedos al azar (minutos)",
+ "fart.max": "Pausa más larga entre pedos al azar (minutos)",
+ "fart.window": "Cuánto tiempo se recuerda un pedo (segundos)",
+ "fart.window_hint": "Durante ese tiempo se le puede pillar, y responde a «qué asco».",
+ "fart.sounds": "Carpeta con tus propios sonidos",
+ "fart.sounds_hint": "Una carpeta del dispositivo con archivos mp3, wav, ogg o flac. Vacío: los sonidos que trae."
+}

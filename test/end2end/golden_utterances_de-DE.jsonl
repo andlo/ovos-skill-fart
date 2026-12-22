@@ -1,6 +1,9 @@
 {"utterance": "hast du gepupst", "lang": "de-DE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "warst du das", "lang": "de-DE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "wer hat gepupst", "lang": "de-DE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "was riecht hier so", "lang": "de-DE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "hier stinkt es", "lang": "de-DE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "was stinkt hier so", "lang": "de-DE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
 {"utterance": "pups", "lang": "de-DE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "furz", "lang": "de-DE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "mach einen pups", "lang": "de-DE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}

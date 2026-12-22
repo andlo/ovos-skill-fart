@@ -1,0 +1,23 @@
+{
+ "fart.title": "Prut",
+ "fart.intro": "En prut, når du beder om den, eller når ingen venter den. Den nægter alt – i første omgang.",
+ "fart.now": "Lige nu",
+ "fart.random": "Tilfældige prutter",
+ "fart.on": "Slået til",
+ "fart.off": "Slået fra",
+ "fart.do_now": "Prut nu",
+ "fart.start": "Start tilfældige prutter",
+ "fart.stop": "Stop tilfældige prutter",
+ "fart.no_sounds": "Der blev ikke fundet nogen pruttelyde.",
+ "fart.settings": "Indstillinger",
+ "fart.lie_first": "Lyver først",
+ "fart.lie_first_hint": "Når du spørger, hvem der gjorde det, siger den »det var ikke mig« første gang og tilstår anden gang. Slået fra: den tilstår med det samme.",
+ "fart.comments": "Hvor tit den siger noget efter en prut",
+ "fart.comments_hint": "0 er aldrig, 1 er hver gang. Efter tilfældige prutter ser den bare uskyldig ud og siger intet.",
+ "fart.min": "Korteste pause mellem tilfældige prutter (minutter)",
+ "fart.max": "Længste pause mellem tilfældige prutter (minutter)",
+ "fart.window": "Hvor længe en prut huskes (sekunder)",
+ "fart.window_hint": "Så længe kan den blive afsløret, og så længe svarer den på »adr«.",
+ "fart.sounds": "Mappe med dine egne lyde",
+ "fart.sounds_hint": "En mappe på enheden med mp3-, wav-, ogg- eller flac-filer. Tom: de lyde, den kom med."
+}

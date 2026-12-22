@@ -1,6 +1,9 @@
 {"utterance": "did you fart", "lang": "en-US", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "was that you", "lang": "en-US", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "who farted", "lang": "en-US", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "what is that smell", "lang": "en-US", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "what's that smell", "lang": "en-US", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "something smells", "lang": "en-US", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
 {"utterance": "fart", "lang": "en-US", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "make a fart", "lang": "en-US", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "let one rip", "lang": "en-US", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}

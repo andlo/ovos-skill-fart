@@ -1,0 +1,23 @@
+{
+ "fart.title": "Pet",
+ "fart.intro": "Un pet quand tu le demandes, ou quand personne ne s'y attend. Il nie tout – au début.",
+ "fart.now": "En ce moment",
+ "fart.random": "Pets au hasard",
+ "fart.on": "Activé",
+ "fart.off": "Désactivé",
+ "fart.do_now": "Péter maintenant",
+ "fart.start": "Commencer les pets au hasard",
+ "fart.stop": "Arrêter les pets au hasard",
+ "fart.no_sounds": "Aucun bruit de pet n'a été trouvé.",
+ "fart.settings": "Réglages",
+ "fart.lie_first": "Ment d'abord",
+ "fart.lie_first_hint": "Quand tu demandes qui a fait ça, il nie la première fois et avoue la deuxième. Désactivé : il avoue tout de suite.",
+ "fart.comments": "À quelle fréquence il dit quelque chose après un pet",
+ "fart.comments_hint": "0 : jamais, 1 : à chaque fois. Après un pet au hasard, il prend juste un air innocent et ne dit rien.",
+ "fart.min": "Pause la plus courte entre les pets au hasard (minutes)",
+ "fart.max": "Pause la plus longue entre les pets au hasard (minutes)",
+ "fart.window": "Combien de temps un pet reste en mémoire (secondes)",
+ "fart.window_hint": "Pendant ce temps, il peut se faire prendre, et il répond à « beurk ».",
+ "fart.sounds": "Dossier avec tes propres sons",
+ "fart.sounds_hint": "Un dossier sur l'appareil avec des fichiers mp3, wav, ogg ou flac. Vide : les sons fournis."
+}

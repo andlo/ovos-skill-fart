@@ -1,6 +1,9 @@
 {"utterance": "te has tirado un pedo", "lang": "es-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "has sido tú", "lang": "es-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "quién se ha tirado un pedo", "lang": "es-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "qué es ese olor", "lang": "es-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "qué huele así", "lang": "es-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "algo huele mal", "lang": "es-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
 {"utterance": "tírate un pedo", "lang": "es-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "haz un pedo", "lang": "es-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "echa un pedo", "lang": "es-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}

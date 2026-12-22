@@ -1,6 +1,9 @@
 {"utterance": "var det dig der pruttede", "lang": "da-DK", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "var det dig", "lang": "da-DK", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
 {"utterance": "hvem pruttede", "lang": "da-DK", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "hvad er det der lugter", "lang": "da-DK", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "det lugter", "lang": "da-DK", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "her lugter", "lang": "da-DK", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
 {"utterance": "prut", "lang": "da-DK", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "lav en prut", "lang": "da-DK", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
 {"utterance": "slip en prut", "lang": "da-DK", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}

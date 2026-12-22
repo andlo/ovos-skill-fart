@@ -1,0 +1,23 @@
+{
+ "fart.title": "Fart",
+ "fart.intro": "A fart when you ask for it, or when nobody expects it. It denies everything – at first.",
+ "fart.now": "Right now",
+ "fart.random": "Random farts",
+ "fart.on": "On",
+ "fart.off": "Off",
+ "fart.do_now": "Fart now",
+ "fart.start": "Start random farts",
+ "fart.stop": "Stop random farts",
+ "fart.no_sounds": "No fart sounds were found.",
+ "fart.settings": "Settings",
+ "fart.lie_first": "Lies first",
+ "fart.lie_first_hint": "When you ask who did it, it says it wasn't me the first time and owns up the second. Off: it owns up at once.",
+ "fart.comments": "How often it says something after a fart",
+ "fart.comments_hint": "0 is never, 1 is every time. Random farts are always followed by an innocent look and no words.",
+ "fart.min": "Shortest pause between random farts (minutes)",
+ "fart.max": "Longest pause between random farts (minutes)",
+ "fart.window": "How long a fart is remembered (seconds)",
+ "fart.window_hint": "For this long it can be caught, and it answers yuck.",
+ "fart.sounds": "Folder with your own sounds",
+ "fart.sounds_hint": "A folder on the device with mp3, wav, ogg or flac files. Empty: the sounds it came with."
+}

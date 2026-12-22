@@ -1,0 +1,23 @@
+{
+ "fart.title": "Scoreggia",
+ "fart.intro": "Una scoreggia quando la chiedi, o quando nessuno se l'aspetta. Nega tutto, all'inizio.",
+ "fart.now": "In questo momento",
+ "fart.random": "Scoregge a caso",
+ "fart.on": "Attive",
+ "fart.off": "Disattivate",
+ "fart.do_now": "Scoreggia ora",
+ "fart.start": "Avvia le scoregge a caso",
+ "fart.stop": "Ferma le scoregge a caso",
+ "fart.no_sounds": "Non è stato trovato nessun suono di scoreggia.",
+ "fart.settings": "Impostazioni",
+ "fart.lie_first": "Prima mente",
+ "fart.lie_first_hint": "Quando chiedi chi è stato, la prima volta nega e la seconda confessa. Disattivato: confessa subito.",
+ "fart.comments": "Quanto spesso dice qualcosa dopo una scoreggia",
+ "fart.comments_hint": "0 è mai, 1 è ogni volta. Dopo le scoregge a caso fa solo la faccia innocente e non dice niente.",
+ "fart.min": "Pausa più breve tra le scoregge a caso (minuti)",
+ "fart.max": "Pausa più lunga tra le scoregge a caso (minuti)",
+ "fart.window": "Per quanto tempo si ricorda una scoreggia (secondi)",
+ "fart.window_hint": "Per tutto questo tempo può essere scoperto, e risponde a «che schifo».",
+ "fart.sounds": "Cartella con i tuoi suoni",
+ "fart.sounds_hint": "Una cartella sul dispositivo con file mp3, wav, ogg o flac. Vuoto: i suoni inclusi."
+}

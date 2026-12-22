@@ -1,0 +1,23 @@
+{
+ "fart.title": "Pum",
+ "fart.intro": "Um pum quando o pedes, ou quando ninguém espera. Nega tudo – ao início.",
+ "fart.now": "Neste momento",
+ "fart.random": "Puns ao acaso",
+ "fart.on": "Ligado",
+ "fart.off": "Desligado",
+ "fart.do_now": "Dar um pum agora",
+ "fart.start": "Começar os puns ao acaso",
+ "fart.stop": "Parar os puns ao acaso",
+ "fart.no_sounds": "Não foi encontrado nenhum som de pum.",
+ "fart.settings": "Definições",
+ "fart.lie_first": "Primeiro mente",
+ "fart.lie_first_hint": "Quando perguntas quem foi, da primeira vez nega e da segunda confessa. Desligado: confessa logo.",
+ "fart.comments": "Com que frequência diz alguma coisa depois de um pum",
+ "fart.comments_hint": "0 é nunca, 1 é sempre. Depois dos puns ao acaso só faz cara de inocente e não diz nada.",
+ "fart.min": "Pausa mais curta entre puns ao acaso (minutos)",
+ "fart.max": "Pausa mais longa entre puns ao acaso (minutos)",
+ "fart.window": "Quanto tempo um pum é lembrado (segundos)",
+ "fart.window_hint": "Durante esse tempo pode ser apanhado, e responde a «que nojo».",
+ "fart.sounds": "Pasta com os teus próprios sons",
+ "fart.sounds_hint": "Uma pasta no dispositivo com ficheiros mp3, wav, ogg ou flac. Vazio: os sons incluídos."
+}
