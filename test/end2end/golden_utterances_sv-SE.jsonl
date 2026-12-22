@@ -1,0 +1,15 @@
+{"utterance": "var det du som fes", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "var det du", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "vem fes", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "vad är det som luktar", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "det luktar", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "här luktar det", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "fis", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "fisa", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "släpp en fis", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "fis slumpmässigt", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "fisa slumpmässigt", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "fisa då och då", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "sluta fisa", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "sluta prutta", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "inga fler fisar", "lang": "sv-SE", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}

@@ -1,0 +1,23 @@
+{
+ "fart.title": "Promp",
+ "fart.intro": "En promp når du ber om den, eller når ingen venter den. Den nekter for alt – i første omgang.",
+ "fart.now": "Akkurat nå",
+ "fart.random": "Tilfeldige promper",
+ "fart.on": "På",
+ "fart.off": "Av",
+ "fart.do_now": "Promp nå",
+ "fart.start": "Start tilfeldige promper",
+ "fart.stop": "Stopp tilfeldige promper",
+ "fart.no_sounds": "Fant ingen prompelyder.",
+ "fart.settings": "Innstillinger",
+ "fart.lie_first": "Lyver først",
+ "fart.lie_first_hint": "Når du spør hvem som gjorde det, sier den at det ikke var den første gang, og tilstår andre gang. Av: den tilstår med en gang.",
+ "fart.comments": "Hvor ofte den sier noe etter en promp",
+ "fart.comments_hint": "0 er aldri, 1 er hver gang. Etter tilfeldige promper ser den bare uskyldig ut og sier ingenting.",
+ "fart.min": "Korteste pause mellom tilfeldige promper (minutter)",
+ "fart.max": "Lengste pause mellom tilfeldige promper (minutter)",
+ "fart.window": "Hvor lenge en promp huskes (sekunder)",
+ "fart.window_hint": "Så lenge kan den bli avslørt, og så lenge svarer den på «æsj».",
+ "fart.sounds": "Mappe med dine egne lyder",
+ "fart.sounds_hint": "En mappe på enheten med mp3-, wav-, ogg- eller flac-filer. Tom: lydene den kom med."
+}

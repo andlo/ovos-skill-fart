@@ -1,0 +1,23 @@
+{
+ "fart.title": "Puzkerra",
+ "fart.intro": "Puzker bat eskatzen duzunean, edo inork espero ez duenean. Dena ukatzen du, hasieran.",
+ "fart.now": "Une honetan",
+ "fart.random": "Ausazko puzkerrak",
+ "fart.on": "Piztuta",
+ "fart.off": "Itzalita",
+ "fart.do_now": "Bota puzkerra orain",
+ "fart.start": "Hasi ausazko puzkerrak",
+ "fart.stop": "Gelditu ausazko puzkerrak",
+ "fart.no_sounds": "Ez da puzker soinurik aurkitu.",
+ "fart.settings": "Ezarpenak",
+ "fart.lie_first": "Lehenengo gezurra",
+ "fart.lie_first_hint": "Nor izan den galdetzen duzunean, lehen aldian ukatu egiten du eta bigarrenean aitortu. Itzalita: berehala aitortzen du.",
+ "fart.comments": "Zenbatetan esaten duen zerbait puzker baten ondoren",
+ "fart.comments_hint": "0 inoiz ez da, 1 beti. Ausazko puzkerren ondoren errugabe aurpegia jartzen du eta ez du ezer esaten.",
+ "fart.min": "Ausazko puzkerren arteko etenik laburrena (minutuak)",
+ "fart.max": "Ausazko puzkerren arteko etenik luzeena (minutuak)",
+ "fart.window": "Zenbat denboraz gogoratzen den puzker bat (segundoak)",
+ "fart.window_hint": "Denbora horretan harrapa daiteke, eta «nazka» esaten denean erantzuten du.",
+ "fart.sounds": "Zure soinuen karpeta",
+ "fart.sounds_hint": "Gailuko karpeta bat, mp3, wav, ogg edo flac fitxategiekin. Hutsik: berekin dakartzan soinuak."
+}

@@ -1,0 +1,23 @@
+{
+ "fart.title": "Fis",
+ "fart.intro": "En fis när du ber om den, eller när ingen väntar sig den. Den nekar till allt – till en början.",
+ "fart.now": "Just nu",
+ "fart.random": "Slumpmässiga fisar",
+ "fart.on": "På",
+ "fart.off": "Av",
+ "fart.do_now": "Fis nu",
+ "fart.start": "Starta slumpmässiga fisar",
+ "fart.stop": "Stoppa slumpmässiga fisar",
+ "fart.no_sounds": "Hittade inga fisljud.",
+ "fart.settings": "Inställningar",
+ "fart.lie_first": "Ljuger först",
+ "fart.lie_first_hint": "När du frågar vem som gjorde det nekar den första gången och erkänner andra gången. Av: den erkänner direkt.",
+ "fart.comments": "Hur ofta den säger något efter en fis",
+ "fart.comments_hint": "0 är aldrig, 1 är varje gång. Efter slumpmässiga fisar ser den bara oskyldig ut och säger inget.",
+ "fart.min": "Kortaste paus mellan slumpmässiga fisar (minuter)",
+ "fart.max": "Längsta paus mellan slumpmässiga fisar (minuter)",
+ "fart.window": "Hur länge en fis blir ihågkommen (sekunder)",
+ "fart.window_hint": "Så länge kan den bli påkommen, och så länge svarar den på ”usch”.",
+ "fart.sounds": "Mapp med dina egna ljud",
+ "fart.sounds_hint": "En mapp på enheten med mp3-, wav-, ogg- eller flac-filer. Tom: ljuden den kom med."
+}

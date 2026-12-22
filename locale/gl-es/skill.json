@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-fart.andlo",
+  "source": "https://github.com/andlo/ovos-skill-fart",
+  "package_name": "ovos-skill-fart",
+  "pip_spec": "ovos-skill-fart",
+  "license": "GPL-3.0-or-later",
+  "author": "andlo",
+  "name": "Peido",
+  "description": "Fai que o teu asistente de voz bote peidos, cando llo pides ou ao chou, e que despois o negue todo. Funciona sen conexión.",
+  "examples": [
+    "bota un peido",
+    "botaches un peido",
+    "bota peidos ao chou",
+    "deixa de botar peidos"
+  ],
+  "tags": [
+    "diversión",
+    "humor",
+    "entretemento",
+    "peido"
+  ],
+  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-fart/main/icon.png"
+}

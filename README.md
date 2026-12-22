@@ -55,7 +55,7 @@ Without the control panel, the same settings go in the skill's `settings.json`: 
 
 ## Languages
 
-Everything it says and hears is in da-DK, de-DE, en-US, es-ES, fr-FR, it-IT, nl-NL and pt-PT. The newest texts in German, Spanish, French, Italian, Dutch and Portuguese are machine translated – corrections are very welcome.
+Everything it says and hears is in all of Emkay's languages: ca-ES, da-DK, de-DE, en-US, es-ES, eu-ES, fr-FR, gl-ES, it-IT, nb-NO, nl-NL, pt-BR, pt-PT and sv-SE. Basque, Brazilian Portuguese, Catalan, Galician, Norwegian and Swedish are machine translated, and so are the newest texts in German, Spanish, French, Italian, Dutch and Portuguese – corrections are very welcome.
 
 All languages come from one table, [tools/gen_locale.py](https://github.com/andlo/ovos-skill-fart/blob/main/tools/gen_locale.py). Edit the table, run `python tools/gen_locale.py`, and open a pull request.
 

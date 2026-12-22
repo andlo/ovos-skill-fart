@@ -1,0 +1,23 @@
+{
+ "fart.title": "Pet",
+ "fart.intro": "Un pet quan el demanes, o quan ningú no se l'espera. Ho nega tot, al principi.",
+ "fart.now": "Ara mateix",
+ "fart.random": "Pets a l'atzar",
+ "fart.on": "Activat",
+ "fart.off": "Desactivat",
+ "fart.do_now": "Tira't un pet ara",
+ "fart.start": "Comença els pets a l'atzar",
+ "fart.stop": "Atura els pets a l'atzar",
+ "fart.no_sounds": "No s'ha trobat cap so de pet.",
+ "fart.settings": "Configuració",
+ "fart.lie_first": "Primer menteix",
+ "fart.lie_first_hint": "Quan preguntes qui ha estat, la primera vegada ho nega i la segona confessa. Desactivat: confessa de seguida.",
+ "fart.comments": "Amb quina freqüència diu alguna cosa després d'un pet",
+ "fart.comments_hint": "0 és mai, 1 és cada vegada. Després dels pets a l'atzar només fa cara d'innocent i no diu res.",
+ "fart.min": "Pausa més curta entre pets a l'atzar (minuts)",
+ "fart.max": "Pausa més llarga entre pets a l'atzar (minuts)",
+ "fart.window": "Quant de temps es recorda un pet (segons)",
+ "fart.window_hint": "Durant aquest temps se'l pot enxampar, i respon a «ecs».",
+ "fart.sounds": "Carpeta amb els teus sons",
+ "fart.sounds_hint": "Una carpeta del dispositiu amb fitxers mp3, wav, ogg o flac. Buit: els sons que porta."
+}

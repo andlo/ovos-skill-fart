@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-fart.andlo",
+  "source": "https://github.com/andlo/ovos-skill-fart",
+  "package_name": "ovos-skill-fart",
+  "pip_spec": "ovos-skill-fart",
+  "license": "GPL-3.0-or-later",
+  "author": "andlo",
+  "name": "Fis",
+  "description": "Får din röstassistent att fisa - på begäran eller helt slumpmässigt - och neka till allt efteråt. Fungerar helt offline.",
+  "examples": [
+    "fis",
+    "var det du som fes",
+    "fis slumpmässigt",
+    "sluta fisa"
+  ],
+  "tags": [
+    "kul",
+    "humor",
+    "underhållning",
+    "fis"
+  ],
+  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-fart/main/icon.png"
+}

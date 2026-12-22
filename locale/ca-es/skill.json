@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-fart.andlo",
+  "source": "https://github.com/andlo/ovos-skill-fart",
+  "package_name": "ovos-skill-fart",
+  "pip_spec": "ovos-skill-fart",
+  "license": "GPL-3.0-or-later",
+  "author": "andlo",
+  "name": "Pet",
+  "description": "Fa que el teu assistent de veu es tiri pets, quan l'hi demanes o a l'atzar, i que després ho negui tot. Funciona sense connexió.",
+  "examples": [
+    "tira't un pet",
+    "t'has tirat un pet",
+    "tira't pets a l'atzar",
+    "deixa de tirar-te pets"
+  ],
+  "tags": [
+    "diversió",
+    "humor",
+    "entreteniment",
+    "pet"
+  ],
+  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-fart/main/icon.png"
+}

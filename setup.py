@@ -61,7 +61,7 @@ with open("README.md", "r") as f:
 setup(
     name=PYPI_NAME,
     version=get_version(),
-    description="Makes your OVOS voice assistant fart - on request or at random - and deny everything afterwards. Offline, 8 languages.",
+    description="Makes your OVOS voice assistant fart - on request or at random - and deny everything afterwards. Offline, 14 languages.",
     long_description=long_description,
     long_description_content_type="text/markdown",
     url=URL,

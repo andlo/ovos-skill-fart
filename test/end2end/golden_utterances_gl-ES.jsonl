@@ -1,0 +1,15 @@
+{"utterance": "botaches un peido", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "fuches ti", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "quen botou un peido", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "que é ese cheiro", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "que cheira así", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "algo cheira mal", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "bota un peido", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "fai un peido", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "solta un peido", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "bota peidos ao chou", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "bota un peido de cando en vez", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "peidos ao chou", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "deixa de botar peidos", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "para de botar peidos", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "non máis peidos", "lang": "gl-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
