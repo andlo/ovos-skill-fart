@@ -1,0 +1,15 @@
+{"utterance": "puzkerra bota duzu", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "zu izan zara", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "nork bota du puzkerra", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "zer da usain hori", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "zerk du usain hori", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "usain txarra dago", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "bota puzker bat", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "egin puzker bat", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "puzkerra", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "bota puzkerrak ausaz", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "bota puzker bat noizean behin", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "ausazko puzkerrak", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "utzi puzkerrak botatzeari", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "puzker gehiagorik ez", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "gelditu puzkerrak", "lang": "eu-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}

@@ -9,7 +9,9 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 LOCALE = ROOT / "locale"
 LANGS = sorted(p.name for p in LOCALE.iterdir() if p.is_dir())
-EXPECTED_LANGS = {"en-us", "da-dk", "de-de", "es-es", "fr-fr", "it-it", "nl-nl", "pt-pt"}
+# the languages Emkay supports (emkay-voice/design, languages.json)
+EXPECTED_LANGS = {"ca-es", "da-dk", "de-de", "en-us", "es-es", "eu-es", "fr-fr", "gl-es",
+                  "it-it", "nb-no", "nl-nl", "pt-br", "pt-pt", "sv-se"}
 
 
 def _files(lang):
@@ -71,3 +73,12 @@ def test_a_smell_is_not_an_accusation(lang):
     def lines(name):
         return set((LOCALE / lang / name).read_text(encoding="utf-8").splitlines())
     assert not lines("smell.intent") & lines("accuse.intent")
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_no_sentence_belongs_to_two_intents(lang):
+    seen = {}
+    for f in (LOCALE / lang).glob("*.intent"):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            assert line not in seen, f"{line}: {seen.get(line)} and {f.name}"
+            seen[line] = f.name

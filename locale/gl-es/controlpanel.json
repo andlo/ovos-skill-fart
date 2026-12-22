@@ -1,0 +1,23 @@
+{
+ "fart.title": "Peido",
+ "fart.intro": "Un peido cando o pides, ou cando ninguén o espera. Négao todo, ao principio.",
+ "fart.now": "Agora mesmo",
+ "fart.random": "Peidos ao chou",
+ "fart.on": "Activado",
+ "fart.off": "Desactivado",
+ "fart.do_now": "Botar un peido agora",
+ "fart.start": "Comezar os peidos ao chou",
+ "fart.stop": "Parar os peidos ao chou",
+ "fart.no_sounds": "Non se atopou ningún son de peido.",
+ "fart.settings": "Axustes",
+ "fart.lie_first": "Primeiro mente",
+ "fart.lie_first_hint": "Cando preguntas quen foi, a primeira vez négao e a segunda confesa. Desactivado: confesa de seguida.",
+ "fart.comments": "Con que frecuencia di algo despois dun peido",
+ "fart.comments_hint": "0 é nunca, 1 é sempre. Despois dos peidos ao chou só pon cara de inocente e non di nada.",
+ "fart.min": "Pausa máis curta entre peidos ao chou (minutos)",
+ "fart.max": "Pausa máis longa entre peidos ao chou (minutos)",
+ "fart.window": "Canto tempo se lembra un peido (segundos)",
+ "fart.window_hint": "Durante ese tempo pódeselle pillar, e responde a «que noxo».",
+ "fart.sounds": "Cartafol cos teus propios sons",
+ "fart.sounds_hint": "Un cartafol do dispositivo con ficheiros mp3, wav, ogg ou flac. Baleiro: os sons que trae."
+}

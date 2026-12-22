@@ -1,0 +1,15 @@
+{"utterance": "t'has tirat un pet", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "has estat tu", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "qui s'ha tirat un pet", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "què és aquesta olor", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "què fa aquesta olor", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "alguna cosa fa pudor", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "tira't un pet", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "fes un pet", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "deixa anar un pet", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "tira't pets a l'atzar", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "tira't un pet de tant en tant", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "pets a l'atzar", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "deixa de tirar-te pets", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "para de tirar-te pets", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "no més pets", "lang": "ca-ES", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}

@@ -1,0 +1,15 @@
+{"utterance": "var det du som prompet", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "var det deg", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "hvem prompet", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "hva er det som lukter", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "det lukter", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "her lukter det", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "promp", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "lag en promp", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "slipp en promp", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "promp tilfeldig", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "promp en gang iblant", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "slipp en promp nå og da", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "slutt å prompe", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "hold opp å prompe", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "ikke flere promper", "lang": "nb-NO", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}

@@ -1,0 +1,15 @@
+{"utterance": "você soltou um pum", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "foi você", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "quem soltou um pum", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "accuse"}
+{"utterance": "que cheiro é esse", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "o que é esse cheiro", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "tem alguma coisa cheirando mal", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "smell"}
+{"utterance": "solta um pum", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "faz um pum", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "dá um pum", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "fart"}
+{"utterance": "solta puns ao acaso", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "solta um pum de vez em quando", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "solta um de vez em quando", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_start"}
+{"utterance": "para de soltar puns", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "para de peidar", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}
+{"utterance": "chega de puns", "lang": "pt-BR", "skill_id": "ovos-skill-fart.andlo", "intent_label": "random_stop"}

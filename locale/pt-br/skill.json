@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-fart.andlo",
+  "source": "https://github.com/andlo/ovos-skill-fart",
+  "package_name": "ovos-skill-fart",
+  "pip_spec": "ovos-skill-fart",
+  "license": "GPL-3.0-or-later",
+  "author": "andlo",
+  "name": "Pum",
+  "description": "Faz o seu assistente de voz soltar puns, quando você pede ou ao acaso, e depois negar tudo. Funciona totalmente offline.",
+  "examples": [
+    "solta um pum",
+    "você soltou um pum",
+    "solta puns ao acaso",
+    "para de soltar puns"
+  ],
+  "tags": [
+    "diversão",
+    "humor",
+    "entretenimento",
+    "pum"
+  ],
+  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-fart/main/icon.png"
+}
