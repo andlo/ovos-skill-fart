@@ -72,7 +72,7 @@ setup(
     author="Andreas Lorensen",
     author_email="andlo@outlook.dk",
     license="GPL-3.0-or-later",
-    python_requires=">=3.9",
+    python_requires=">=3.10",
     classifiers=[
         "Development Status :: 5 - Production/Stable",
         "Intended Audience :: End Users/Desktop",
